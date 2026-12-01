@@ -1,0 +1,11 @@
+{
+  "name": "DeLunaTech Projetador de Aplicativos",
+  "short_name": "Projetador",
+  "description": "Organize sua ideia de aplicativo e prepare uma definição inicial de projeto PWA.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f6fa",
+  "theme_color": "#10243b",
+  "icons": []
+}

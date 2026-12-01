@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Nave Espacial</title>
+<meta name="theme-color" content="#0A0A12">
+<meta name="description" content="Jogo de nave espacial: 10 fases, chefões e desafio final.">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="cv"></canvas>
+  <button id="pausebtn" data-act="pause" aria-label="Pausar" hidden>II</button>
+
+  <section id="sc-menu" class="screen">
+    <h1>NAVE<br>ESPACIAL</h1>
+    <div class="record">RECORDE<b id="rec">—</b></div>
+    <label class="field">Nome do piloto
+      <input id="name" maxlength="12" autocomplete="off" spellcheck="false" placeholder="Digite um nome">
+    </label>
+    <p id="name-hint" class="hint" hidden>Digite um nome para guardar seus recordes.</p>
+    <button id="play-btn" class="btn" data-act="play">Jogar</button>
+    <button class="btn alt" data-act="rank">Ranking</button>
+    <p class="help">Setas: mover · Z: atirar · X: bomba · C: foco (mais lento)<br>P ou Esc: pausa</p>
+  </section>
+
+  <section id="sc-pause" class="screen" hidden>
+    <h2>PAUSA</h2>
+    <button class="btn" data-act="resume">Continuar</button>
+    <button class="btn alt" data-act="restart">Reiniciar fase</button>
+    <button class="btn alt" data-act="quit">Voltar ao início</button>
+  </section>
+
+  <section id="sc-clear" class="screen" hidden>
+    <h2 id="cl-title">FASE CONCLUÍDA</h2>
+    <dl class="sum">
+      <dt>Pontos da fase</dt><dd id="cl-a">0</dd>
+      <dt>Bônus sem dano</dt><dd id="cl-b">0</dd>
+      <dt>Bônus de vidas</dt><dd id="cl-c">0</dd>
+      <dt class="tot">Total</dt><dd id="cl-d" class="tot">0</dd>
+    </dl>
+    <button id="next-btn" class="btn" data-act="next">Próxima fase</button>
+  </section>
+
+  <section id="sc-over" class="screen" hidden>
+    <h2 id="over-title">FIM DE JOGO</h2>
+    <p id="over-sub" class="sub"></p>
+    <div class="record">PONTUAÇÃO<b id="over-score">0</b></div>
+    <p id="over-rec" class="newrec"></p>
+    <button class="btn" data-act="again">Jogar novamente</button>
+    <button class="btn alt" data-act="rank">Ranking</button>
+    <button class="btn alt" data-act="menu">Início</button>
+  </section>
+
+  <section id="sc-rank" class="screen" hidden>
+    <h2>RANKING</h2>
+    <ol id="rank-list"></ol>
+    <button class="btn" data-act="menu">Voltar</button>
+  </section>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

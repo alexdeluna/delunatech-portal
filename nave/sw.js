@@ -1,6 +1,6 @@
 // Service worker: guarda os arquivos do jogo para funcionar sem internet.
 // Ao mudar qualquer arquivo, aumente o número da versão abaixo.
-const CACHE = 'nave-v1';
+const CACHE = 'nave-v3';
 const FILES = ['./', 'index.html', 'style.css', 'app.js', 'manifest.json', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {
